@@ -51,5 +51,8 @@
       "!src/index.js",
       "!src/testUtils.js"
     ]
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
